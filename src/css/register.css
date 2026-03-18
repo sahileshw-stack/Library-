@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+.register-wrapper {
+  min-height: 100vh;
+  background: #fdf8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.register-card {
+  background: white;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 560px;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.register-card-header {
+  background: #1a1a2e;
+  padding: 28px 32px;
+  text-align: center;
+}
+
+.register-card-header .icon {
+  font-size: 36px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.register-card-header h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  color: #f5a623;
+  margin-bottom: 4px;
+}
+
+.register-card-header p {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  color: rgba(255,255,255,0.5);
+}
+
+.register-card-body {
+  padding: 32px;
+}
+
+.register-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.register-form .form-group {
+  margin-bottom: 16px;
+}
+
+.register-form .form-group label {
+  display: block;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: #1a1a2e;
+  margin-bottom: 6px;
+}
+
+.register-form .form-group input,
+.register-form .form-group textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid #e2d9c5;
+  border-radius: 8px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  background: #fdf8f0;
+  color: #1a1a2e;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.register-form .form-group input:focus,
+.register-form .form-group textarea:focus {
+  border-color: #e94560;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(233,69,96,0.1);
+}
+
+.register-form .form-group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.register-submit-btn {
+  width: 100%;
+  padding: 13px;
+  background: #e94560;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: 8px;
+}
+
+.register-submit-btn:hover {
+  background: #d63651;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(233,69,96,0.3);
+}
+
+.register-submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.register-error {
+  background: rgba(239,68,68,0.1);
+  border: 1px solid rgba(239,68,68,0.2);
+  color: #dc2626;
+  padding: 11px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.register-success {
+  background: rgba(16,185,129,0.1);
+  border: 1px solid rgba(16,185,129,0.2);
+  color: #065f46;
+  padding: 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.register-footer {
+  text-align: center;
+  padding: 16px 32px 24px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.register-footer a {
+  color: #e94560;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.register-footer a:hover { text-decoration: underline; }
+
+@media (max-width: 480px) {
+  .register-form-row { grid-template-columns: 1fr; }
+  .register-card-body { padding: 24px; }
+}

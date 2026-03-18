@@ -1,0 +1,177 @@
+/* Admin-specific styles */
+.admin-sidebar .sidebar-logo {
+  color: #f5a623;
+}
+
+.admin-stat-card-accent {
+  border-left: 4px solid #e94560;
+}
+
+.admin-stat-card-gold {
+  border-left: 4px solid #f5a623;
+}
+
+.admin-stat-card-blue {
+  border-left: 4px solid #3b82f6;
+}
+
+.admin-stat-card-green {
+  border-left: 4px solid #10b981;
+}
+
+.credentials-box {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 10px;
+  padding: 18px;
+  margin-top: 16px;
+}
+
+.credentials-box h4 {
+  color: #065f46;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.credential-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #d1fae5;
+  font-size: 13px;
+}
+
+.credential-row:last-child { border-bottom: none; }
+.credential-label { color: #6b7280; font-weight: 500; }
+.credential-value {
+  font-family: monospace;
+  background: #065f46;
+  color: white;
+  padding: 3px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.complaint-card {
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #e2d9c5;
+  padding: 20px;
+  margin-bottom: 14px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  transition: box-shadow 0.2s;
+}
+
+.complaint-card:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+
+.complaint-card.unread {
+  border-left: 4px solid #e94560;
+}
+
+.complaint-card.resolved {
+  border-left: 4px solid #10b981;
+  opacity: 0.85;
+}
+
+.complaint-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.complaint-from {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.complaint-date {
+  font-size: 11px;
+  color: #9ca3af;
+}
+
+.complaint-subject {
+  font-family: 'Playfair Display', serif;
+  font-size: 16px;
+  color: #1a1a2e;
+  margin-bottom: 8px;
+}
+
+.complaint-message {
+  font-size: 13px;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+.complaint-reply-area {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid #e2d9c5;
+}
+
+.complaint-reply-area textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1.5px solid #e2d9c5;
+  border-radius: 8px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  resize: vertical;
+  min-height: 70px;
+  outline: none;
+}
+
+.complaint-reply-area textarea:focus {
+  border-color: #e94560;
+}
+
+.row-card {
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #e2d9c5;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  transition: box-shadow 0.2s;
+}
+
+.row-card:hover { box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
+
+.row-info h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 16px;
+  color: #1a1a2e;
+}
+
+.row-info .row-code {
+  font-size: 11px;
+  color: #9ca3af;
+  font-family: monospace;
+  margin-top: 2px;
+}
+
+.row-stats {
+  display: flex;
+  gap: 16px;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.row-stat {
+  text-align: center;
+}
+
+.row-stat strong {
+  display: block;
+  font-size: 18px;
+  font-family: 'Playfair Display', serif;
+  color: #1a1a2e;
+}
